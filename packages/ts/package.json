@@ -33,7 +33,7 @@
     "url": "git+https://github.com/signet-protocol/signet-circuits.git",
     "directory": "packages/ts"
   },
-  "license": "UNLICENSED",
+  "license": "MIT",
   "private": false,
   "publishConfig": {
     "access": "public"
